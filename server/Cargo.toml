@@ -1,0 +1,21 @@
+[package]
+name = "mergeboard-server"
+description = "Connects people who work on the same board"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+axum = { version = "0.8", default-features = false, features = ["http1", "tokio", "ws"] }
+getrandom = "0.4"
+mergeboard-core = { path = "../core" }
+tokio = { version = "1", features = ["fs", "macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+tower-http = { version = "0.7", features = ["fs"] }
+
+[dev-dependencies]
+futures-util = "0.3"
+tokio-tungstenite = "0.30"
+
+[lints]
+workspace = true

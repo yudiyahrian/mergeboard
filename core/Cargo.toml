@@ -1,0 +1,13 @@
+[package]
+name = "mergeboard-core"
+description = "A whiteboard that many people can change at the same time, even offline"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[lints]
+workspace = true

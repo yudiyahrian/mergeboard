@@ -1,0 +1,33 @@
+name: mergeboard
+description: A whiteboard for many people. It also works offline and merges everything later.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  code_assets: ^2.2.0
+  flutter:
+    sdk: flutter
+  hooks: ^2.2.0
+  material_ui: ^1.14.0
+  web: ^1.1.0
+  web_socket_channel: ^3.0.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Familjen
+      fonts:
+        - asset: assets/fonts/FamiljenGrotesk-Medium.ttf
+        - asset: assets/fonts/FamiljenGrotesk-Bold.ttf
+          weight: 700
+    - family: Shantell
+      fonts:
+        - asset: assets/fonts/ShantellSans-Medium.ttf
